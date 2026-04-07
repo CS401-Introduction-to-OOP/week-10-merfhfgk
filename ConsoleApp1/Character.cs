@@ -7,7 +7,7 @@ public class Character
     public int Level { get; set; }
     public int Health { get; set; }
     public int Gold { get; set; }
-    public CharanterState State {get; set;}
+    public CharacterState State {get; set;}
     public override string ToString()
     {
         return $"{Role} {Name} has level: {Level}, Health at {Health}, Gold: {Gold}, State: {State}";
@@ -15,7 +15,7 @@ public class Character
     
 }
 
-public enum CharanterState
+public enum CharacterState
 {
     Active,
     Wounded,
